@@ -1,0 +1,16 @@
+[00:00:01.778] Server  LOG     ✓ Ready in 1253ms
+[00:00:02.650] Server  WARN    ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+[00:00:03.238] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:05.199] Browser WARN    Image with src "https://images.unsplash.com/photo-1518770660439-4636190af475" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:05.199] Browser WARN    Image with src "https://images.unsplash.com/photo-1517433456452-f9633a875f6f" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:05.199] Browser WARN    Image with src "https://images.unsplash.com/photo-1498050108023-c5249f4df085" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:06.458] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.689] Browser WARN    Image with src "https://images.unsplash.com/photo-1518770660439-4636190af475" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:06.689] Browser WARN    Image with src "https://images.unsplash.com/photo-1518770660439-4636190af475" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:06.689] Browser WARN    Image with src "https://images.unsplash.com/photo-1517433456452-f9633a875f6f" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:06.689] Browser WARN    Image with src "https://images.unsplash.com/photo-1498050108023-c5249f4df085" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:08.481] Browser LOG     {"amount":199900,"amount_due":199900,"amount_paid":0,"attempts":0,"created_at":1768663808,"currency":"INR","entity":"order","id":"order_S4znPZlj3ziow4","notes":[],"offer_id":null,"receipt":"receipt_order_1","status":"created"}
+[00:00:41.256] Browser LOG     HANDLER CALLED ✅ {"razorpay_order_id":"order_S4znPZlj3ziow4","razorpay_payment_id":"pay_S4znf1COafaK8J","razorpay_signature":"9fd5a70c5d79dc12e8dfbf26a87ad0f11a97d21d33e56d0da1cc57fa27cdbdc2"}
+[00:00:41.256] Browser LOG     VERIFY RESPONSE {"message":"Payment verified successfully","success":true}
+[00:01:48.202] Server  LOG     ✓ Compiled in 516ms
